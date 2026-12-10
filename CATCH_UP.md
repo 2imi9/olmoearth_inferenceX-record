@@ -13,8 +13,9 @@ with its confidence) and tells you:
 - which of two maps is better.
 
 It never runs the model, so it works on OlmoEarth's outputs, other models' maps and published products.
-`pip install "olmoearth-inferencex[geo,mcp]"` (1.20.4: 1.20.0's methods, 1.20.3's certificates for maps that are not
-north up, and text-only fixes). Code and pictures: https://github.com/2imi9/olmoearth_inferenceX
+`pip install "olmoearth-inferencex[geo,mcp]"` (1.21.0: 1.20.0's methods, 1.20.3's certificates for maps that are not
+north up, 1.21.0's options for a map stored inside a larger file, and text-only fixes). Code and pictures:
+https://github.com/2imi9/olmoearth_inferenceX
 
 Words used below: a **window** is a small block of pixels (4 by 4 by default); the **margin** is the top class score
 minus the second; the **review set** is the least confident windows, to check first (it is not a sample, so it says
